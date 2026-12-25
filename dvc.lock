@@ -5,8 +5,8 @@ stages:
     deps:
     - path: src/data_ingestion.py
       hash: md5
-      md5: b56c795075815513c7cde3004b622130
-      size: 3677
+      md5: 213ae17b3637266e891e6001d387b5c7
+      size: 3642
     params:
       params.yaml:
         data_ingestion.test_size: 0.2
